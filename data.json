@@ -1,0 +1,1182 @@
+[
+  {
+    "nome": "Santa Chuva",
+    "artista": "Marcelo Camelo",
+    "ano": 2008,
+    "curiosidade": "“Santa Chuva”, do Marcelo Camelo, foi criada em um momento introspectivo após o hiato do Los Hermanos. A música mistura melancolia e recomeço, usando a “chuva” como metáfora de limpeza emocional. Sua sonoridade suave e poética ajudou a marcar a fase solo do artista, mostrando um estilo mais íntimo e delicado.",
+    "link": "https://www.youtube.com/watch?v=qa4qAhfxO0E",
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273a614291ab4f94f6d9f7b28a6",
+    "tags": [
+      "mpb",
+      "indie",
+      "folk brasileiro",
+      "acústico",
+      "poético"
+    ]
+  },
+  {
+    "nome": "Hey Mama",
+    "artista": "Black Eyed Peas",
+    "ano": 2003,
+    "curiosidade": "“Hey Mama”, do Black Eyed Peas, tem uma curiosidade divertida: a versão que ficou famosa no mundo inteiro não é exatamente a mesma do álbum original. A música ganhou um remix especial para virar trilha do comercial do iPod, e esse remix acabou se tornando a versão mais conhecida nas rádios. Além disso, o clipe explora uma vibe colorida e dançante que ajudou a consolidar a fase mais pop e energética do grupo no início dos anos 2000.",
+    "link": "https://www.youtube.com/watch?v=rtczBseiAac",
+    "imagem": "https://i.scdn.co/image/ab67616d0000b2735db09bde92cc685403d7068f",
+    "tags": [
+      "hip hop",
+      "pop",
+      "anos 2000",
+      "dançante",
+      "ipod"
+    ]
+  },
+  {
+    "nome": "(When You Gonna) Give It Up to Me",
+    "artista": "Sean Paul ft. Keyshia Cole",
+    "ano": 2006,
+    "curiosidade": "“(When You Gonna) Give It Up to Me”, do Sean Paul com participação de Keyshia Cole, é uma faixa que mistura dancehall com R&B, refletindo a versatilidade do Sean Paul em incorporar diferentes estilos musicais. A música ganhou destaque não só pela batida contagiante, mas também pelo videoclipe vibrante, que apresenta coreografias energéticas e visuais coloridos, capturando a essência festiva do verão. Além disso, a colaboração com Keyshia Cole trouxe um toque extra de sensualidade à faixa, tornando-a um hit nas pistas de dança.",
+    "link": "https://www.youtube.com/watch?v=bMoNV9oWs2E",
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/1dd7650a5eae9cdde6aa8b4f977fb3a6/1900x1900-000000-81-0-0.jpg",
+    "tags": [
+      "dancehall",
+      "r&b",
+      "anos 2000",
+      "verão",
+      "colaboração"
+    ]
+  },
+  {
+    "nome": "Bohemian Rhapsody",
+    "artista": "Queen",
+    "data_criacao": 1975,
+    "curiosidade": "A música tem quase 6 minutos de duração e uma estrutura complexa que mistura balada, ópera e rock, algo totalmente incomum para a época. As gravadoras achavam que era longa demais para ser um single de sucesso, mas a banda insistiu e a música se tornou um dos maiores hinos da história do rock.",
+    "link": "https://www.youtube.com/watch?v=fJ9rUzIMcZQ",
+    "imagem": "https://i.scdn.co/image/ab67616d0000b2737110a2b3dc32dc1224b7670f",
+    "tags": [
+      "rock",
+      "ópera rock",
+      "anos 70",
+      "épica",
+      "clássico"
+    ]
+  },
+  {
+    "nome": "Smells Like Teen Spirit",
+    "artista": "Nirvana",
+    "data_criacao": 1991,
+    "curiosidade": "O título da música veio de uma pichação que Kathleen Hanna, da banda Bikini Kill, escreveu na parede de Kurt Cobain: 'Kurt smells like Teen Spirit'. Teen Spirit era uma marca de desodorante que a namorada de Kurt usava na época. Ele não sabia disso e achou que a frase tinha um significado revolucionário.",
+    "link": "https://www.youtube.com/watch?v=hTWKbfoikeg",
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273e175a19e530c898d167d39bf",
+    "tags": [
+      "grunge",
+      "rock alternativo",
+      "anos 90",
+      "hino",
+      "nirvana"
+    ]
+  },
+  {
+    "nome": "Billie Jean",
+    "artista": "Michael Jackson",
+    "data_criacao": 1982,
+    "curiosidade": "A icônica linha de baixo da música foi criada pelo próprio Michael Jackson. Quincy Jones, o produtor, queria cortá-la, achando a introdução muito longa, mas Michael insistiu em mantê-la, dizendo que era o que o fazia querer dançar. A performance no especial de TV Motown 25, onde ele estreou o moonwalk, imortalizou a canção.",
+    "link": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y",
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/544862aa5be45bc82ad4ab1a14daf63a/1900x1900-000000-80-0-0.jpg",
+    "tags": [
+      "pop",
+      "r&b",
+      "anos 80",
+      "icônica",
+      "moonwalk"
+    ]
+  },
+  {
+    "nome": "Stairway to Heaven",
+    "artista": "Led Zeppelin",
+    "curiosidade": "Jimmy Page usou uma guitarra de 12 cordas Harmony Sovereign para gravar a introdução acústica. Após o show de 1971 em Edimburgo, a guitarra foi roubada e nunca mais foi recuperada.",
+    "data_criacao": "1971",
+    "link": "https://www.youtube.com/watch?v=QkF3oxziUI4",
+    "tags": [
+      "rock clássico",
+      "progressivo",
+      "anos 70",
+      "épica"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273e1773ff68e5a63841a1ade09"
+  },
+  {
+    "nome": "Losing My Religion",
+    "artista": "R.E.M.",
+    "curiosidade": "Michael Stipe descreveu a frase 'Losing My Religion' como uma expressão comum no sul dos EUA para 'chegar ao limite' ou 'perder a paciência', e não tem conotação diretamente anti-religiosa.",
+    "data_criacao": "1991",
+    "link": "https://www.youtube.com/watch?v=xwtdhWltSIg",
+    "tags": [
+      "alternative rock",
+      "anos 90",
+      "folk-pop",
+      "jangle pop"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273e2dd4e821bcc3f70dc0c8ffd"
+  },
+  {
+    "nome": "Take On Me",
+    "artista": "a-ha",
+    "curiosidade": "O videoclipe inovador, que mistura animação em rotoscopia (desenhos a lápis) e live-action, levou cerca de 16 semanas para ser concluído e impulsionou a música ao topo das paradas globais.",
+    "data_criacao": "1985",
+    "link": "https://www.youtube.com/watch?v=djV11Xbc914",
+    "tags": [
+      "synth-pop",
+      "new wave",
+      "anos 80",
+      "videoclipe icônico"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273e8dd4db47e7177c63b0b7d53"
+  },
+  {
+    "nome": "Construção (Álbum)",
+    "artista": "Chico Buarque",
+    "curiosidade": "O álbum de 1971 é famoso por suas letras que exploram a ditadura militar brasileira e as condições de vida da classe trabalhadora, com as palavras rimando em ritmos métricos estritos, como se fossem tijolos.",
+    "data_criacao": "1971",
+    "link": "https://youtube.com/playlist?list=PLItd1GiqTiJQc5iPzFyDDHaLxcU7e3nGN&si=lhNSMRO4sLm_MmwH",
+    "tags": [
+      "MPB",
+      "protesto",
+      "brasil",
+      "anos 70"
+    ],
+    "imagem": "https://s2-g1.glbimg.com/W6bN0XGqdNN54KNlaROvb3ZDaFs=/0x0:1600x1600/924x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/Q/Q/BwKPFHQda860UKzrVEbg/chicobuarqueconstrucaolpcapa.jpg"
+  },
+  {
+    "nome": "Nuthin' but a 'G' Thang",
+    "artista": "Dr. Dre ft. Snoop Doggy Dogg",
+    "curiosidade": "Esta música é creditada como o marco zero para popularização do subgênero G-Funk, caracterizado pelo uso de sintetizadores e samples pesados de Funk dos anos 70, como P-Funk.",
+    "data_criacao": "1992",
+    "link": "https://www.youtube.com/watch?v=8GliyDgAGQI",
+    "tags": [
+      "hip-hop",
+      "g-funk",
+      "anos 90",
+      "west coast"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273dc20ba099bc933674f58ebae"
+  },
+  {
+    "nome": "One More Time",
+    "artista": "Daft Punk",
+    "curiosidade": "O vocalista Romanthony usou um vocoder e um compressor pesado para criar o efeito vocal 'robotizado' distinto, que se tornou uma marca registrada do Daft Punk e um som definidor do French House.",
+    "data_criacao": "2000",
+    "link": "https://www.youtube.com/watch?v=FGBhQbmPwH8",
+    "tags": [
+      "french house",
+      "eletrônica",
+      "dance",
+      "anos 2000"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/9/99/DaftPunk_OneMoreTime.jpg"
+  },
+  {
+    "nome": "My Funny Valentine",
+    "artista": "Chet Baker",
+    "curiosidade": "Embora tenha sido escrita originalmente para o musical da Broadway 'Babes in Arms' em 1937, a versão melancólica e minimalista de Chet Baker, lançada em 1954, é considerada a definitiva no gênero Cool Jazz.",
+    "data_criacao": "1954",
+    "link": "https://www.youtube.com/watch?v=QuMzUXPEPRM",
+    "tags": [
+      "jazz",
+      "cool jazz",
+      "anos 50",
+      "trompete"
+    ],
+    "imagem": "https://m.media-amazon.com/images/I/71omx-jCx-L._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "nome": "Seven Nation Army",
+    "artista": "The White Stripes",
+    "curiosidade": "O riff de baixo icônico que conduz a música é, na verdade, tocado por Jack White em uma guitarra Kustom Baritone, com um pedal de pitch shift para emular o som de um baixo, já que a dupla não usava baixista.",
+    "data_criacao": "2003",
+    "link": "https://www.youtube.com/watch?v=0J2QdDbelmY",
+    "tags": [
+      "garage rock",
+      "alternative",
+      "anos 2000",
+      "hino de estádio"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/6/62/7nationarmy.jpg"
+  },
+  {
+    "nome": "Superstition",
+    "artista": "Stevie Wonder",
+    "curiosidade": "A música foi originalmente escrita e destinada ao guitarrista Jeff Beck. No entanto, o empresário de Stevie Wonder insistiu que ele a lançasse primeiro, transformando-a em um dos seus maiores hits.",
+    "data_criacao": "1972",
+    "link": "https://www.youtube.com/watch?v=ftdZ363R9kQ",
+    "tags": [
+      "funk",
+      "soul",
+      "anos 70",
+      "motown"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/b/b1/Stevie_wonder-superstition_single.jpg"
+  },
+  {
+    "nome": "Master of Puppets",
+    "artista": "Metallica",
+    "curiosidade": "A faixa-título do álbum de 1986 é uma das mais longas da banda (mais de 8 minutos) e lida com o tema central de controle, abuso de drogas e como a sociedade pode manipular indivíduos.",
+    "data_criacao": "1986",
+    "link": "https://www.youtube.com/watch?v=E0ozmU9cJDg",
+    "tags": [
+      "thrash metal",
+      "anos 80",
+      "heavy metal",
+      "épica"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/b/b2/Metallica_-_Master_of_Puppets_cover.jpg"
+  },
+  {
+    "nome": "Redemption Song",
+    "artista": "Bob Marley & The Wailers",
+    "curiosidade": "É uma das poucas canções de Bob Marley que não apresenta a banda The Wailers. É apenas Bob e seu violão, refletindo seu estado de saúde debilitado e a melancolia de seus últimos dias.",
+    "data_criacao": "1980",
+    "link": "https://www.youtube.com/watch?v=yv5xonFSC4c",
+    "tags": [
+      "reggae",
+      "folk",
+      "acústica",
+      "liberdade"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/e/e5/Bob_Marley_and_the_Wailers_-_Redemption_Song.jpg"
+  },
+  {
+    "nome": "Basket Case",
+    "artista": "Green Day",
+    "curiosidade": "Billie Joe Armstrong escreveu a letra sobre seus ataques de pânico e ansiedade antes de ser formalmente diagnosticado com transtorno do pânico. Ele a chamou de 'Basket Case' (Caso Perdido) para descrever seus sentimentos.",
+    "data_criacao": "1994",
+    "link": "https://www.youtube.com/watch?v=NUTGr5t3MoY",
+    "tags": [
+      "pop punk",
+      "anos 90",
+      "punk rock",
+      "ansiedade"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/1e17054b7bfa6576f64ea867b71ef479/1900x1900-000000-80-0-0.jpg"
+  },
+  {
+    "nome": "La Camisa Negra",
+    "artista": "Juanes",
+    "curiosidade": "A música gerou polêmica na Itália em 2005, onde alguns partidos conservadores tentaram banir a música, interpretando 'camisa negra' como uma referência ao uniforme fascista de Benito Mussolini.",
+    "data_criacao": "2004",
+    "link": "https://www.youtube.com/watch?v=kRt2sRyup6A",
+    "tags": [
+      "pop latino",
+      "rock en español",
+      "colômbia",
+      "anos 2000"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273ae48afceaa855caae5796929"
+  },
+  {
+    "nome": "The Sound of Silence",
+    "artista": "Simon & Garfunkel",
+    "curiosidade": "A versão acústica original (1964) falhou nas paradas. Um produtor adicionou bateria elétrica e instrumentos sem o conhecimento da dupla em 1966, e essa versão remixada se tornou um sucesso massivo.",
+    "data_criacao": "1964",
+    "link": "https://www.youtube.com/watch?v=NAEppFUWLfc",
+    "tags": [
+      "folk rock",
+      "anos 60",
+      "balada",
+      "drama"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/1/1c/SoundsSilence.jpg"
+  },
+  {
+    "nome": "Life on Mars?",
+    "artista": "David Bowie",
+    "curiosidade": "A melodia principal de 'Life on Mars?' foi originalmente baseada em uma versão paródica que Bowie fez da canção francesa 'Comme d'habitude' (que depois se tornou 'My Way'), mas com letras e orquestrações totalmente novas.",
+    "data_criacao": "1971",
+    "link": "https://www.youtube.com/watch?v=AZKcl4-tcuo",
+    "tags": [
+      "art rock",
+      "glam rock",
+      "anos 70",
+      "épica"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/b/bd/Bowie_LifeOnMars.jpg"
+  },
+  {
+    "nome": "Wonderwall",
+    "artista": "Oasis",
+    "curiosidade": "Noel Gallagher repetidamente insistiu que a música não é sobre sua então namorada (Meg Mathews), mas sim sobre um 'amigo imaginário' que viria para salvá-lo de seus problemas.",
+    "data_criacao": "1995",
+    "link": "https://www.youtube.com/watch?v=6hzrDeceEKc",
+    "tags": [
+      "britpop",
+      "alternative rock",
+      "anos 90",
+      "acústica"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/d63b6ce2589b96cee3e6aa85d996023a/1900x1900-000000-81-0-0.jpg"
+  },
+  {
+    "nome": "I Will Survive",
+    "artista": "Gloria Gaynor",
+    "curiosidade": "Originalmente, a música foi lançada como lado B do single 'Substitute'. Foi a demanda popular e incessante dos DJs de clubes noturnos que forçou a gravadora a promovê-la como o lado A principal.",
+    "data_criacao": "1978",
+    "link": "https://www.youtube.com/watch?v=6dYWe1c3OyU",
+    "tags": [
+      "disco",
+      "anos 70",
+      "empoderamento",
+      "hino gay"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/b/bb/Gloria_Gaynor_-_I_Will_Survive_%281979%29.jpeg"
+  },
+  {
+    "nome": "Gangnam Style",
+    "artista": "Psy",
+    "curiosidade": "Em 2014, foi o primeiro vídeo na história do YouTube a ultrapassar 2.147.483.647 visualizações (o máximo que um contador de 32 bits poderia suportar), quebrando o sistema do YouTube e forçando a plataforma a atualizá-lo para um formato de 64 bits.",
+    "data_criacao": "2012",
+    "link": "https://www.youtube.com/watch?v=9bZkp7q19f0",
+    "tags": [
+      "k-pop",
+      "pop",
+      "viral",
+      "anos 2010"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/45e4493fcc15997085491debddcf049e/0x1900-000000-80-0-0.jpg"
+  },
+  {
+    "nome": "Love Galore",
+    "artista": "SZA ft. Travis Scott",
+    "curiosidade": "SZA gravou esta faixa em um período de grande insegurança e quase desistiu de incluí-la no álbum 'Ctrl', mas o produtor ThankGod4Cody a convenceu do potencial da música.",
+    "data_criacao": "2017",
+    "link": "https://www.youtube.com/watch?v=hHXfCOjb3fk",
+    "tags": [
+      "r&b",
+      "neo-soul",
+      "trap",
+      "anos 2010"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/d/d9/Love_Galore_%28SZA_single_-_cover_art%29.jpg"
+  },
+  {
+    "nome": "Comfortably Numb",
+    "artista": "Pink Floyd",
+    "curiosidade": "Os dois solos de guitarra de David Gilmour são frequentemente citados entre os maiores da história do rock. Gilmour e Roger Waters tiveram grandes desentendimentos sobre a forma final da canção, especialmente o tom da orquestração.",
+    "data_criacao": "1979",
+    "link": "https://www.youtube.com/watch?v=7f3EGjRxxNI",
+    "tags": [
+      "rock progressivo",
+      "psicodélico",
+      "anos 70",
+      "guitar solo"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/4/49/Pink-Floyd-Comfortably-Numb-single.jpg"
+  },
+  {
+    "nome": "Since U Been Gone",
+    "artista": "Kelly Clarkson",
+    "curiosidade": "A música foi originalmente oferecida a Pink e depois a Hilary Duff, ambas rejeitaram. A produção pop-rock pesada de Max Martin e Dr. Luke, que incluía um sample de bateria de 'When the Levee Breaks', foi crucial para seu sucesso.",
+    "data_criacao": "2004",
+    "link": "https://www.youtube.com/watch?v=R7UrFYvl5TE",
+    "tags": [
+      "pop rock",
+      "power pop",
+      "anos 2000",
+      "hino de separação"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b27303dadde4d9d305c1c3e0d91c"
+  },
+  {
+    "nome": "Evidências",
+    "artista": "Chitãozinho & Xororó",
+    "curiosidade": "Apesar de ser o hino não-oficial do sertanejo romântico brasileiro e ser identificada com a dupla, a música foi gravada originalmente por José Augusto em 1989, um ano antes da versão mais famosa.",
+    "data_criacao": "1990",
+    "link": "https://www.youtube.com/watch?v=ePjtnSPFWK8",
+    "tags": [
+      "sertanejo",
+      "romântica",
+      "brasil",
+      "anos 90"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b27369394cd1782b2b1560558c02"
+  },
+  {
+    "nome": "Only Shallow",
+    "artista": "My Bloody Valentine",
+    "curiosidade": "A música é o auge do som 'glide' de Kevin Shields, onde ele usa extensivamente a barra de tremolo da guitarra para criar flutuações e desfoques sonoros, um efeito que definiu o gênero Shoegaze.",
+    "data_criacao": "1991",
+    "link": "https://www.youtube.com/watch?v=FyYMzEplnfU",
+    "tags": [
+      "shoegaze",
+      "alternative rock",
+      "noise pop",
+      "anos 90"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/c/cd/Only_Shallow.jpg"
+  },
+  {
+    "nome": "Tubular Bells",
+    "artista": "Mike Oldfield",
+    "curiosidade": "O álbum foi a primeira gravação lançada pela Virgin Records de Richard Branson. Ele ganhou notoriedade mundial quando seu tema de abertura foi usado na trilha sonora do filme de terror 'O Exorcista'.",
+    "data_criacao": "1973",
+    "link": "https://www.youtube.com/watch?v=nbYQYOM66MA",
+    "tags": [
+      "instrumental",
+      "rock progressivo",
+      "anos 70",
+      "trilha sonora"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/0/0d/Mike_oldfield_tubular_bells_album_cover.jpg"
+  },
+  {
+    "nome": "Just Like Heaven",
+    "artista": "The Cure",
+    "curiosidade": "Robert Smith se inspirou para escrever esta música após uma viagem romântica de carro que ele fez com sua futura esposa, Mary Poole, para o sul da Inglaterra. Ele se esforçou para garantir que soasse 'pop e leve'.",
+    "data_criacao": "1987",
+    "link": "https://www.youtube.com/watch?v=n3nPiBai66M",
+    "tags": [
+      "new wave",
+      "jangle pop",
+      "anos 80",
+      "romântica"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/6/64/Capa_de_Just_Like_Heaven.jpg"
+  },
+  {
+    "nome": "I Heard It Through the Grapevine",
+    "artista": "Marvin Gaye",
+    "curiosidade": "A versão de Marvin Gaye foi lançada um ano *depois* da versão de Gladys Knight & the Pips, que foi a primeira a fazer sucesso, mas a versão de Gaye acabou se tornando a mais icônica e a que permaneceu mais tempo no topo das paradas.",
+    "data_criacao": "1968",
+    "link": "https://www.youtube.com/watch?v=VWG3npfEoHo",
+    "tags": [
+      "soul",
+      "motown",
+      "anos 60",
+      "clássica"
+    ],
+    "imagem": "https://m.media-amazon.com/images/I/61hHQCY4NUL._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "nome": "Common People",
+    "artista": "Pulp",
+    "curiosidade": "O vocalista Jarvis Cocker se inspirou na canção após conhecer uma estudante grega rica que queria \"viver como pessoas comuns\" enquanto fazia compras no supermercado de St Martin's College em Londres.",
+    "data_criacao": "1995",
+    "link": "https://www.youtube.com/watch?v=yuTMWgOduFM",
+    "tags": [
+      "britpop",
+      "anos 90",
+      "alternativo",
+      "ironia"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/c/cb/Pulp_-_Common_People.JPG"
+  },
+  {
+    "nome": "Around the World",
+    "artista": "Daft Punk",
+    "curiosidade": "A música usa apenas cinco instrumentos e o título (\"Around the World\") é a única frase cantada, repetida exatamente 144 vezes ao longo dos 7 minutos de duração da faixa do álbum.",
+    "data_criacao": "1997",
+    "link": "https://www.youtube.com/watch?v=K0HSD_i2DvA",
+    "tags": [
+      "house",
+      "eletrônica",
+      "anos 90",
+      "dance"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/c/cd/Aroundtheworld_DaftPunk.jpg"
+  },
+  {
+    "nome": "Get Up, Stand Up",
+    "artista": "Bob Marley & The Wailers",
+    "curiosidade": "Embora creditada a Bob Marley e Peter Tosh, Marley escreveu o primeiro verso sobre espiritualidade, enquanto Tosh insistiu em incluir o segundo verso, mais político e combativo, refletindo a luta por direitos civis.",
+    "data_criacao": "1973",
+    "link": "https://www.youtube.com/watch?v=IhQEBAl3Gpk",
+    "tags": [
+      "reggae",
+      "protesto",
+      "anos 70",
+      "política"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Wailers_-_Get_Up%2C_Stand_Up.jpg"
+  },
+  {
+    "nome": "Whole Lotta Love",
+    "artista": "Led Zeppelin",
+    "curiosidade": "A música enfrentou problemas legais porque Robert Plant utilizou, sem crédito inicial, versos da canção \"You Need Love\" de Willie Dixon. Um acordo foi feito em 1985 dando crédito de co-autoria a Dixon.",
+    "data_criacao": "1969",
+    "link": "https://www.youtube.com/watch?v=HQmmM_qwG4k",
+    "tags": [
+      "hard rock",
+      "blues",
+      "anos 60",
+      "psicodélico"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/6/66/Wllsingle.jpg"
+  },
+  {
+    "nome": "Like a Prayer",
+    "artista": "Madonna",
+    "curiosidade": "O videoclipe causou enorme controvérsia, apresentando Madonna beijando um santo negro e cruzes em chamas. A Pepsi cancelou um patrocínio milionário com a artista devido à reação conservadora da Igreja.",
+    "data_criacao": "1989",
+    "link": "https://www.youtube.com/watch?v=79fzeNUqQbQ",
+    "tags": [
+      "pop",
+      "anos 80",
+      "controvérsia",
+      "dance"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/0/08/Madonna_-_Like_a_Prayer_album.png"
+  },
+  {
+    "nome": "Águas de Março",
+    "artista": "Tom Jobim e Elis Regina",
+    "curiosidade": "A versão mais famosa é o dueto de 1974 no álbum \"Elis & Tom\". Jobim escreveu a música em sua casa no Rio, descrevendo o fim do verão e a chegada das chuvas de março através de uma lista de objetos e eventos cotidianos.",
+    "data_criacao": "1972",
+    "link": "https://www.youtube.com/watch?v=E1tOV7y94DY",
+    "tags": [
+      "mpb",
+      "bossa nova",
+      "jazz",
+      "brasil"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273292018d60c3e04f17656657a"
+  },
+  {
+    "nome": "Black Hole Sun",
+    "artista": "Soundgarden",
+    "curiosidade": "O título surgiu quando o vocalista Chris Cornell ouviu um noticiário e entendeu erroneamente a frase \"black hole sun\" (sol buraco negro), achando que soava como um título psicodélico e apocalíptico.",
+    "data_criacao": "1994",
+    "link": "https://www.youtube.com/watch?v=3mbBbFH9fAg",
+    "tags": [
+      "grunge",
+      "anos 90",
+      "rock alternativo",
+      "psicodélico"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/Black_Hole_Sun.jpg/250px-Black_Hole_Sun.jpg"
+  },
+  {
+    "nome": "C.R.E.A.M.",
+    "artista": "Wu-Tang Clan",
+    "curiosidade": "O acrônimo C.R.E.A.M. significa \"Cash Rules Everything Around Me\" (Dinheiro Comanda Tudo ao Meu Redor). A música é um retrato sombrio e realista da luta pela sobrevivência financeira em Nova York.",
+    "data_criacao": "1993",
+    "link": "https://www.youtube.com/watch?v=PBwAxmrE194",
+    "tags": [
+      "hip hop",
+      "anos 90",
+      "east coast",
+      "hardcore rap"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/d/d9/Wu-Tang-Cream-cover.jpg"
+  },
+  {
+    "nome": "Heroes",
+    "artista": "David Bowie",
+    "curiosidade": "Bowie escreveu a música enquanto olhava pela janela do estúdio Hansa em Berlim Ocidental. Ele viu seu produtor, Tony Visconti, abraçando sua amante perto do Muro de Berlim, e isso o inspirou a criar uma história de amor proibido contra a tirania.",
+    "data_criacao": "1977",
+    "link": "https://www.youtube.com/watch?v=lXgkuM2NhYI",
+    "tags": [
+      "art rock",
+      "anos 70",
+      "berlim",
+      "glam rock"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/7/7b/David_Bowie_-_Heroes.png"
+  },
+  {
+    "nome": "Single Ladies (Put a Ring on It)",
+    "artista": "Beyoncé",
+    "curiosidade": "A coreografia icônica e minimalista do videoclipe foi inspirada na coreografia \"Mexican Breakfast\" de Bob Fosse, de 1969. O vídeo foi gravado em preto e branco com um orçamento relativamente baixo, focando apenas na performance.",
+    "data_criacao": "2008",
+    "link": "https://www.youtube.com/watch?v=4m1EFMoRFvY",
+    "tags": [
+      "r&b",
+      "pop",
+      "anos 2000",
+      "dance"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b273801c4d205accdba0a468a10b"
+  },
+  {
+    "nome": "Take Five",
+    "artista": "The Dave Brubeck Quartet",
+    "curiosidade": "A música é famosa por sua incomum assinatura de tempo 5/4, o que a torna distintiva no jazz. O baterista Joe Morello inspirou o conceito rítmico, e foi o saxofonista Paul Desmond quem a compôs.",
+    "data_criacao": "1959",
+    "link": "https://www.youtube.com/watch?v=-DHuW1h1wHw",
+    "tags": [
+      "jazz",
+      "instrumental",
+      "anos 50",
+      "cool jazz"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/e/e5/Time_out_album_cover.jpg"
+  },
+  {
+    "nome": "London Calling",
+    "artista": "The Clash",
+    "curiosidade": "A capa icônica do álbum (onde o baixista Paul Simonon quebra seu baixo no palco) é uma homenagem fotográfica direta à capa de Elvis Presley para seu álbum de estreia.",
+    "data_criacao": "1979",
+    "link": "https://www.youtube.com/watch?v=EfK-WX2pa8c",
+    "tags": [
+      "punk rock",
+      "anos 70",
+      "política",
+      "new wave"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/0/00/TheClashLondonCallingalbumcover.jpg"
+  },
+  {
+    "nome": "November Rain",
+    "artista": "Guns N' Roses",
+    "curiosidade": "O videoclipe é um dos mais caros da história da música. Axl Rose teria escrito a primeira versão da música no final dos anos 70, mas ela só foi finalizada e lançada no álbum *Use Your Illusion I*.",
+    "data_criacao": "1991",
+    "link": "https://www.youtube.com/watch?v=8SbUC-UaAxE",
+    "tags": [
+      "hard rock",
+      "power ballad",
+      "anos 90",
+      "metal"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/a09f568b4a445d9605b1e19959d00e77/1900x1900-000000-80-0-0.jpg"
+  },
+  {
+    "nome": "Hallelujah",
+    "artista": "Leonard Cohen",
+    "curiosidade": "Cohen levou quase cinco anos para escrever a música, produzindo cerca de 80 rascunhos de versos. A versão mais famosa e que popularizou a canção globalmente foi a de Jeff Buckley, lançada em 1994, que mudou a estrutura dos versos originais de Cohen.",
+    "data_criacao": "1984",
+    "link": "https://www.youtube.com/watch?v=YrLk4vdY28Q",
+    "tags": [
+      "folk",
+      "anos 80",
+      "poesia",
+      "acústica"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/4/45/Cohen_Hallelujah_single.jpg"
+  },
+  {
+    "nome": "Despacito",
+    "artista": "Luis Fonsi ft. Daddy Yankee",
+    "curiosidade": "O videoclipe se tornou o primeiro na história do YouTube a atingir 3 bilhões de visualizações, quebrando recordes de streaming global. A versão remix com Justin Bieber ajudou a impulsionar a música para o mercado anglófono.",
+    "data_criacao": "2017",
+    "link": "https://www.youtube.com/watch?v=kJQP7kiw5Fk",
+    "tags": [
+      "pop latino",
+      "reggaeton",
+      "global",
+      "hit"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/7985ef4ccd9e66af2fc3c18d629689aa/1900x1900-000000-80-0-0.jpg"
+  },
+  {
+    "nome": "Mr. Brightside",
+    "artista": "The Killers",
+    "curiosidade": "A letra é baseada em uma experiência real do vocalista Brandon Flowers, que descobriu que sua namorada estava o traindo em um pub. A música é famosa por nunca ter saído das paradas de sucesso no Reino Unido desde seu lançamento.",
+    "data_criacao": "2003",
+    "link": "https://www.youtube.com/watch?v=gGdGFtwCNBE",
+    "tags": [
+      "indie rock",
+      "anos 2000",
+      "post-punk revival",
+      "melancolia"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/1/17/The_Killers_-_Hot_Fuss.png"
+  },
+  {
+    "nome": "Nessun Dorma",
+    "artista": "Luciano Pavarotti",
+    "curiosidade": "Embora seja uma ária clássica da ópera 'Turandot' de Puccini, Pavarotti a tornou um fenômeno global ao cantá-la na Copa do Mundo FIFA de 1990, impulsionando a música clássica para o estrelato pop.",
+    "data_criacao": "1990",
+    "link": "https://www.youtube.com/watch?v=cWc7vYjgnTs",
+    "tags": [
+      "ópera",
+      "clássico",
+      "vocal",
+      "pavarotti"
+    ],
+    "imagem": "https://m.media-amazon.com/images/I/51df-cb8O7L._UF894,1000_QL80_.jpg"
+  },
+  {
+    "nome": "Give Up the Funk (Tear the Roof Off the Sucker)",
+    "artista": "Parliament",
+    "curiosidade": "George Clinton, líder da banda, criou todo um universo mitológico sci-fi em torno do P-Funk. Esta música é um hino que celebra a libertação e o poder do ritmo, sendo amplamente sampleada no hip-hop.",
+    "data_criacao": "1975",
+    "link": "https://www.youtube.com/watch?v=gBWH3OWfT2Y",
+    "tags": [
+      "funk",
+      "p-funk",
+      "anos 70",
+      "groove"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/3/3c/Tearsucker.jpg"
+  },
+  {
+    "nome": "Teardrop",
+    "artista": "Massive Attack",
+    "curiosidade": "O grupo queria que Madonna cantasse a faixa, mas acabaram escolhendo Elizabeth Fraser (Cocteau Twins). Quando Fraser gravou, ela estava grávida; a batida do baixo no início imita a batida de um coração.",
+    "data_criacao": "1998",
+    "link": "https://www.youtube.com/watch?v=u7K72X4eo_s",
+    "tags": [
+      "trip hop",
+      "anos 90",
+      "eletrônica",
+      "downtempo"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/1/10/Massive_Attack_-_Teardrop.jpg"
+  },
+  {
+    "nome": "Que País É Este",
+    "artista": "Legião Urbana",
+    "curiosidade": "A música foi composta originalmente em 1978 por Renato Russo, na época da ditadura militar, mas só foi gravada pela Legião Urbana quase dez anos depois. A canção continua sendo um hino de protesto contra a corrupção no Brasil.",
+    "data_criacao": "1987",
+    "link": "https://www.youtube.com/watch?v=y68mlZ6X2v0",
+    "tags": [
+      "rock nacional",
+      "anos 80",
+      "protesto",
+      "brasil"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/4/4e/Legi%C3%A3o_Urbana_-_Que_Pa%C3%ADs_%C3%89_Este.jpg"
+  },
+  {
+    "nome": "Just Like Honey",
+    "artista": "The Jesus and Mary Chain",
+    "curiosidade": "Famosa por sua distorção barulhenta (noise pop) combinada com melodias pop doces, foi popularizada para uma nova geração ao ser usada como a música final do aclamado filme 'Lost in Translation' (2003).",
+    "data_criacao": "1985",
+    "link": "https://www.youtube.com/watch?v=7EgB__YratE",
+    "tags": [
+      "shoegaze",
+      "anos 80",
+      "indie",
+      "dream pop"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b2734b5f115b26a0236a4e502eb9"
+  },
+  {
+    "nome": "Stayin' Alive",
+    "artista": "Bee Gees",
+    "curiosidade": "O ritmo constante de 103 batidas por minuto é o ritmo ideal recomendado para realizar a compressão torácica em primeiros socorros (RCP), tornando-a uma ferramenta didática em cursos de ressuscitação.",
+    "data_criacao": "1977",
+    "link": "https://www.youtube.com/watch?v=fNFzfwLM72c",
+    "tags": [
+      "disco",
+      "anos 70",
+      "dance",
+      "trilha sonora"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/0/0c/TheBeeGeesSaturdayNightFeveralbumcover.jpg"
+  },
+  {
+    "nome": "The Dark Side of the Moon (Álbum)",
+    "artista": "Pink Floyd",
+    "curiosidade": "Este álbum permaneceu nas paradas da Billboard por 741 semanas consecutivas (mais de 14 anos), um recorde absoluto que nunca foi quebrado, mesmo décadas após seu lançamento.",
+    "data_criacao": "1973",
+    "link": "https://www.youtube.com/playlist?list=PLHmguiAhyeHWzYg8XE4wLT_iC0_RC1Wti",
+    "tags": [
+      "rock progressivo",
+      "conceitual",
+      "anos 70",
+      "álbum"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f6/The_Dark_Side_of_The_Moon.jpg"
+  },
+  {
+    "nome": "Bad Guy",
+    "artista": "Billie Eilish",
+    "curiosidade": "A música é notável pelo seu contraste entre a melodia calma e sussurrada de Eilish e a batida minimalista e pesada. O som de 'estalo' que pontua o refrão foi criado a partir de um sample de um carro dando ré.",
+    "data_criacao": "2019",
+    "link": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+    "tags": [
+      "pop",
+      "dark pop",
+      "anos 2010",
+      "minimalista"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/6630083f454d48eadb6a9b53f035d734/500x500.jpg"
+  },
+  {
+    "nome": "Stay",
+    "artista": "The Kid Laroi & Justin Bieber",
+    "curiosidade": "A canção foi produzida por Cashmere Cat e Skrillex. Embora seja classificada como pop-punk, ela utiliza um loop de bateria eletrônica 'four-on-the-floor' que a tornou extremamente popular em plataformas como o TikTok.",
+    "data_criacao": "2021",
+    "link": "https://www.youtube.com/watch?v=kTJczUoc26U",
+    "tags": [
+      "pop",
+      "synth-pop",
+      "colaboração",
+      "hit global",
+      "2020s"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/0/0c/The_Kid_Laroi_and_Justin_Bieber_-_Stay.png"
+  },
+  {
+    "nome": "Umbrella",
+    "artista": "Rihanna ft. Jay-Z",
+    "curiosidade": "A música foi originalmente oferecida à Britney Spears. Quando ela recusou, o produtor Tricky Stewart sugeriu Rihanna, que a transformou em seu primeiro grande hit global e um dos pilares do pop dos anos 2000.",
+    "data_criacao": "2007",
+    "link": "https://www.youtube.com/watch?v=CvBfHwUxHIk",
+    "tags": [
+      "R&B",
+      "pop",
+      "hip hop",
+      "verão",
+      "anos 2000"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/91276466fbc876d96be9e6926060af60/1900x1900-000000-81-0-0.jpg"
+  },
+  {
+    "nome": "Lose Yourself",
+    "artista": "Eminem",
+    "curiosidade": "Eminem escreveu a maior parte da letra e dos versos nos intervalos das filmagens do filme '8 Mile'. Ele ganhou um Oscar de Melhor Canção Original, algo raro para uma música de rap.",
+    "data_criacao": "2002",
+    "link": "https://www.youtube.com/watch?v=7YuAzR2XVAM",
+    "tags": [
+      "rap",
+      "hip hop",
+      "trilha sonora",
+      "motivação",
+      "anos 2000"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/3/39/8milecover.jpg"
+  },
+  {
+    "nome": "Crazy in Love",
+    "artista": "Beyoncé ft. Jay-Z",
+    "curiosidade": "O famoso riff de metais é sampleado da música 'Are You My Woman? (Tell Me So)' do grupo The Chi-Lites de 1970. Beyoncé inicialmente achou que o sample era muito 'old-school', mas foi convencida por Rich Harrison.",
+    "data_criacao": "2003",
+    "link": "https://www.youtube.com/watch?v=ViwtNLUqkMY",
+    "tags": [
+      "pop",
+      "R&B",
+      "funk",
+      "diva pop",
+      "anos 2000"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/1ea1a631aa5235bbd0063643beb96fa8/1900x1900-000000-80-0-0.jpg"
+  },
+  {
+    "nome": "Hotline Bling",
+    "artista": "Drake",
+    "curiosidade": "O beat de 'Hotline Bling' contém um sample de 'Why Can't We Live Together' do cantor jamaicano Timmy Thomas. A batida suave e o vídeo minimalista e estilizado geraram inúmeros memes e paródias na internet.",
+    "data_criacao": "2015",
+    "link": "https://www.youtube.com/watch?v=uxpDa-c-4Mc",
+    "tags": [
+      "hip hop",
+      "R&B",
+      "viral",
+      "dança",
+      "trap"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b2739416ed64daf84936d89e671c"
+  },
+  {
+    "nome": "Cruel Summer",
+    "artista": "Taylor Swift",
+    "curiosidade": "Embora tenha sido uma favorita dos fãs desde o lançamento do álbum 'Lover' em 2019, a música só se tornou um hit massivo nas paradas globais em 2023, impulsionada pela 'The Eras Tour', demonstrando seu poder de permanência.",
+    "data_criacao": "2019",
+    "link": "https://www.youtube.com/watch?v=ic8j13piAhQ",
+    "tags": [
+      "pop",
+      "synth-pop",
+      "retorno",
+      "eletropop",
+      "anos 2010"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/6111c5ab9729c8eac47883e4e50e9cf8/1900x1900-000000-80-0-0.jpg"
+  },
+  {
+    "nome": "DNA.",
+    "artista": "Kendrick Lamar",
+    "curiosidade": "A música apresenta samples de vozes de noticiários da Fox News que criticavam a performance de Kendrick Lamar no BET Awards, transformando a crítica em parte da intensidade da faixa.",
+    "data_criacao": "2017",
+    "link": "https://www.youtube.com/watch?v=NLZRYQMLDW4",
+    "tags": [
+      "hip hop",
+      "rap consciente",
+      "hardcore rap",
+      "crítica social",
+      "anos 2010"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/5/51/Kendrick_Lamar_-_Damn.png"
+  },
+  {
+    "nome": "Bad Romance",
+    "artista": "Lady Gaga",
+    "curiosidade": "O icônico refrão, que inclui os sons 'Ra-ra-ah-ah-ah, Roma-Roma-ma, Gaga-Ooh-la-la', foi inspirado pelo techno alemão e pela moda de Alexander McQueen. O vídeo é considerado uma obra-prima cinematográfica pop.",
+    "data_criacao": "2009",
+    "link": "https://www.youtube.com/watch?v=qrO4YZeyl0I",
+    "tags": [
+      "eletropop",
+      "dance-pop",
+      "moda",
+      "hit global",
+      "anos 2000"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/4/45/The_Fame_Monster.png"
+  },
+  {
+    "nome": "Bodak Yellow",
+    "artista": "Cardi B",
+    "curiosidade": "O título é uma referência à Kodak Black, um rapper que inspirou Cardi B. Foi a primeira música de rap de uma rapper feminina solo a atingir o topo da Billboard Hot 100 desde 'Doo Wop (That Thing)' de Lauryn Hill em 1998.",
+    "data_criacao": "2017",
+    "link": "https://www.youtube.com/watch?v=PEGccV-NOm8",
+    "tags": [
+      "trap",
+      "hip hop",
+      "rapper feminina",
+      "sucesso viral",
+      "anos 2010"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/9617334140532d2a13584042f38e67fa/1900x1900-000000-80-0-0.jpg"
+  },
+  {
+    "nome": "Kiss Me More",
+    "artista": "Doja Cat ft. SZA",
+    "curiosidade": "A faixa sampleia 'Gimme, Gimme (Disco Side)' da lenda do soul e disco Evelyn King. A melodia leve e o sample de disco ajudaram a cimentar a Doja Cat como uma artista versátil que mistura rap, pop e R&B.",
+    "data_criacao": "2021",
+    "link": "https://www.youtube.com/watch?v=0EVVKs6DQLo",
+    "tags": [
+      "pop",
+      "R&B",
+      "disco",
+      "anos 2020",
+      "colaboração"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/6/61/Doja_Cat_-_Planet_Her.png"
+  },
+  {
+    "nome": "Old Town Road",
+    "artista": "Lil Nas X ft. Billy Ray Cyrus",
+    "curiosidade": "A canção explodiu originalmente no TikTok e causou controvérsia na Billboard por ser removida da parada country, levando Lil Nas X a convidar o ícone country Billy Ray Cyrus para o remix que quebrou recordes.",
+    "data_criacao": "2019",
+    "link": "https://www.youtube.com/watch?v=r7qovpFAGrQ",
+    "tags": [
+      "country trap",
+      "viral",
+      "recordista",
+      "hip hop",
+      "anos 2010"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/1/1c/Old_Town_Road_cover.jpg"
+  },
+  {
+    "nome": "Don't Start Now",
+    "artista": "Dua Lipa",
+    "curiosidade": "Esta música foi o carro-chefe do álbum 'Future Nostalgia', que trouxe o pop de volta às raízes disco e funk dos anos 70 e 80, inspirando uma onda de artistas a seguir o mesmo caminho de 'revival'.",
+    "data_criacao": "2019",
+    "link": "https://www.youtube.com/watch?v=oygrmJFKYZY",
+    "tags": [
+      "disco",
+      "pop",
+      "funk",
+      "dance",
+      "anos 2010"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b2734bc66095f8a70bc4e6593f4f"
+  },
+  {
+    "nome": "Sunflower",
+    "artista": "Post Malone & Swae Lee",
+    "curiosidade": "Escrita para a trilha sonora do filme de animação 'Homem-Aranha no Aranhaverso', a música possui a distinção de ser uma das poucas faixas a passar um ano inteiro no Top 20 da Billboard Hot 100.",
+    "data_criacao": "2018",
+    "link": "https://www.youtube.com/watch?v=ApXoWvfEYVU",
+    "tags": [
+      "hip hop",
+      "pop",
+      "trilha sonora",
+      "melancólica",
+      "anos 2010"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d00001e02ef376d3257503f734de0eefc"
+  },
+  {
+    "nome": "Gold Digger",
+    "artista": "Kanye West ft. Jamie Foxx",
+    "curiosidade": "O gancho principal, cantado por Jamie Foxx, é um sample da música 'I Got a Woman' de Ray Charles. Kanye West acelerou o sample e o transformou em uma faixa de hip-hop de grande sucesso, vencedora do Grammy.",
+    "data_criacao": "2005",
+    "link": "https://www.youtube.com/watch?v=6vwNcNOTVzY",
+    "tags": [
+      "hip hop",
+      "pop rap",
+      "soul sample",
+      "anos 2000",
+      "satírica"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/7cbfc94084895e59b5a313a98ab1bd9a/500x500.jpg"
+  },
+  {
+    "nome": "Rolling in the Deep",
+    "artista": "Adele",
+    "curiosidade": "O hit levou Adele à fama internacional e foi um dos primeiros hits globais a ter sucesso estrondoso mesmo sem um uso pesado de autotune ou sintetizadores, focando na força vocal e na composição simples de R&B.",
+    "data_criacao": "2010",
+    "link": "https://www.youtube.com/watch?v=rYEDA3JcQqw",
+    "tags": [
+      "soul",
+      "pop",
+      "blues",
+      "balada",
+      "anos 2010"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/8bdaf37e2e7f883e84bbc3462c938293/1900x1900-000000-81-0-0.jpg"
+  },
+  {
+    "nome": "Blinding Lights",
+    "artista": "The Weeknd",
+    "curiosidade": "A música se tornou a canção com mais tempo nas paradas da história da Billboard, dominando por mais de dois anos. Seu som synthwave é uma homenagem clara à música pop e à estética dos anos 80.",
+    "data_criacao": "2019",
+    "link": "https://www.youtube.com/watch?v=4NRXx6U8ABQ",
+    "tags": [
+      "synthwave",
+      "pop",
+      "anos 80 revival",
+      "recordista",
+      "dance"
+    ],
+    "imagem": "https://lastfm.freetls.fastly.net/i/u/ar0/4583932b753c96d0d2f22fe9774e5ef3.jpg"
+  },
+  {
+    "nome": "Thank U, Next",
+    "artista": "Ariana Grande",
+    "curiosidade": "Lançada inesperadamente após eventos pessoais tumultuados, a letra da música lista e agradece ex-namorados famosos, popularizando o conceito de gratidão pelo passado em vez de ressentimento.",
+    "data_criacao": "2018",
+    "link": "https://www.youtube.com/watch?v=gl1aHhXnN1k",
+    "tags": [
+      "pop",
+      "R&B",
+      "empoderamento",
+      "sucesso imediato",
+      "anos 2010"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/d/dd/Thank_U%2C_Next_album_cover.png"
+  },
+  {
+    "nome": "Savage",
+    "artista": "Megan Thee Stallion",
+    "curiosidade": "Esta música se tornou um hino durante a pandemia e foi impulsionada por um desafio de dança viral no TikTok. Um remix de sucesso contou com a participação de Beyoncé, aumentando ainda mais seu alcance.",
+    "data_criacao": "2020",
+    "link": "https://www.youtube.com/watch?v=EOxj2ROIxok",
+    "tags": [
+      "trap",
+      "hip hop",
+      "viral",
+      "rapper feminina",
+      "empoderamento"
+    ],
+    "imagem": "https://static.wikia.nocookie.net/megantheestallion/images/2/28/Savage_Cover.jpg/revision/latest?cb=20210508224459"
+  },
+  {
+    "nome": "Kill Bill",
+    "artista": "SZA",
+    "curiosidade": "A letra da música, que fala sobre matar um ex-namorado e sua nova parceira, foi inspirada diretamente pelo filme de Quentin Tarantino, embora a própria SZA tenha dito que não seria capaz de fazê-lo na vida real.",
+    "data_criacao": "2022",
+    "link": "https://www.youtube.com/watch?v=SQnc1QibapQ",
+    "tags": [
+      "R&B",
+      "neo-soul",
+      "vingança",
+      "anos 2020",
+      "melancólica"
+    ],
+    "imagem": "https://i1.sndcdn.com/artworks-ODCf2n5XQUId-0-t500x500.jpg"
+  },
+  {
+    "nome": "Good 4 u",
+    "artista": "Olivia Rodrigo",
+    "curiosidade": "A canção é uma mistura de pop-punk e grunge que remete ao rock alternativo dos anos 90 e 2000, e gerou controvérsia ao ter que adicionar créditos de composição a Hayley Williams do Paramore, devido à semelhança com 'Misery Business'.",
+    "data_criacao": "2021",
+    "link": "https://www.youtube.com/watch?v=gNi_6U5Pm_o",
+    "tags": [
+      "pop-punk",
+      "rock alternativo",
+      "gen-z",
+      "desabafo",
+      "anos 2020"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/b/b2/Olivia_Rodrigo_-_SOUR.png"
+  },
+  {
+    "nome": "Thinkin Bout You",
+    "artista": "Frank Ocean",
+    "curiosidade": "Originalmente, a música foi escrita para Bridget Kelly, mas Frank Ocean decidiu mantê-la para seu aclamado álbum de estreia 'Channel Orange', definindo o som do R&B alternativo da década.",
+    "data_criacao": "2012",
+    "link": "https://www.youtube.com/watch?v=6JHu3b-pbh8",
+    "tags": [
+      "R&B alternativo",
+      "soul",
+      "indie",
+      "atmosférica",
+      "anos 2010"
+    ],
+    "imagem": "https://images.genius.com/dd5ea94df41dc660fb16f7d90e37c353.1000x1000x1.jpg"
+  },
+  {
+    "nome": "Sicko Mode",
+    "artista": "Travis Scott",
+    "curiosidade": "Conhecida por sua estrutura não convencional, 'Sicko Mode' é essencialmente composta por três canções em uma, com mudanças bruscas de ritmo e batida, popularizando o formato 'mosaico' no trap moderno.",
+    "data_criacao": "2018",
+    "link": "https://www.youtube.com/watch?v=6ONRf7h3Mdk",
+    "tags": [
+      "trap",
+      "hip hop",
+      "experimental",
+      "recordista",
+      "anos 2010"
+    ],
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaSoXDg-UfIEr4CgoJ8Y5j3GvdC67koSiSdg&s"
+  },
+  {
+    "nome": "Dynamite",
+    "artista": "BTS",
+    "curiosidade": "Foi a primeira música completamente em inglês do grupo, lançada durante a pandemia com o objetivo de levantar o ânimo dos fãs. Tornou-se a primeira música de um grupo sul-coreano a alcançar o número 1 na Billboard Hot 100.",
+    "data_criacao": "2020",
+    "link": "https://www.youtube.com/watch?v=gdZLi9oWNZg",
+    "tags": [
+      "K-Pop",
+      "pop",
+      "disco",
+      "recordista",
+      "anos 2020"
+    ],
+    "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/BTS_Dynamite_%28NightTime_Version%29.svg/1200px-BTS_Dynamite_%28NightTime_Version%29.svg.png"
+  },
+  {
+    "nome": "Super Bass",
+    "artista": "Nicki Minaj",
+    "curiosidade": "Embora seja um rap, a batida eletrônica e o gancho pop tornaram 'Super Bass' um crossover massivo. A letra inclui palavras inventadas e rimas complexas que se tornaram sua marca registrada.",
+    "data_criacao": "2011",
+    "link": "https://www.youtube.com/watch?v=4JipHEz53sU",
+    "tags": [
+      "pop rap",
+      "eletropop",
+      "hip hop",
+      "flow",
+      "anos 2010"
+    ],
+    "imagem": "https://i.scdn.co/image/ab67616d0000b27316177606545738c778c6b780"
+  },
+  {
+    "nome": "Firework",
+    "artista": "Katy Perry",
+    "curiosidade": "A inspiração para a música veio de um livro que Katy Perry estava lendo sobre a capacidade de 'soltar a luz interior'. O vídeo contou com a participação de fãs reais, tornando-se um hino de autoaceitação e empoderamento.",
+    "data_criacao": "2010",
+    "link": "https://www.youtube.com/watch?v=QGJuMBdaqIw",
+    "tags": [
+      "pop",
+      "hino",
+      "empoderamento",
+      "anos 2010",
+      "power ballad"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/99578b0bb8c838383c414a5b62b5e15d/1900x1900-000000-80-0-0.jpg"
+  },
+  {
+    "nome": "One Of The Girls",
+    "artista": "The Weeknd, JENNIE, Lily-Rose Depp",
+    "curiosidade": "Uma curiosidade interessante sobre “One Of The Girls” é que a música nasceu como parte da série The Idol, mas acabou ficando muito maior que o próprio projeto. Mesmo com a série sendo criticada, a faixa explodiu nas plataformas graças à combinação incomum de The Weeknd, Jennie e Lily-Rose Depp, criando um contraste entre sensualidade, vulnerabilidade e um clima meio sombrio. O mais curioso é que ela se tornou viral meses depois, impulsionada por edits e trends, mostrando que a música superou totalmente a repercussão negativa da série.",
+    "data_criacao": "2023",
+    "link": "https://www.youtube.com/watch?v=Mx92lTYxrJQ",
+    "tags": [
+      "dark-pop",
+      "sensual",
+      "atmosférica",
+      "The Idol",
+      "trend"
+    ],
+    "imagem": "https://cdn-images.dzcdn.net/images/cover/cf979d162bdd9430a742be2ba588c7f6/1900x1900-000000-80-0-0.jpg"
+  }
+]

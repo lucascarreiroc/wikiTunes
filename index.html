@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF8">
+    <meta name="viewport" content="width=devicewidth, initialscale=1.0">
+    <title>wikiTunes</title>
+</head>
+<body>
+    
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WikiTunes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1><span>wiki</span>Tunes</h1>
+        <p>Explore o universo da música. Busque por artistas, álbuns, gêneros e muito mais.</p>
+        <nav>
+            <form id="searchForm">
+                <input type="text" id="searchInput" placeholder="Digite o nome do artista, álbum ou música..." required>
+                <button type="submit" id="searchButton">Pesquisar</button>
+                <button type="button" id="clearButton">Limpar</button>
+            </form>
+        </nav>
+    </header>
+
+    <main id="mainContent">
+        <!-- A área de resultados será preenchida dinamicamente com JavaScript -->
+        <section id="resultsContainer">
+            <div id="initialMessage">
+                <h2>Bem-vindo ao wikiTunes!</h2>
+                <p>Use a barra de pesquisa acima para encontrar informações e curiosidades sobre suas músicas favoritas.</p>
+            </div>
+
+            <!-- 
+                Exemplo de como a estrutura do resultado pode ser gerada pelo seu JS.
+                Você pode usar este bloco como um template.
+            -->
+            <template id="resultTemplate">
+                <article class="result-item">
+                    <img src="" alt="Capa da música" class="result-image">
+                    <h2 class="result-title"></h2>
+                    <!-- Container para o nome do artista e a janela de informações -->
+                    <div class="artist-info-container">
+                        <p class="artist-name"></p>
+                    </div>
+                    <p class="release-year"></p>
+                    <p class="result-curiosity"></p>
+                    <div class="tags-container">
+                        <!-- As tags serão inseridas aqui pelo JS -->
+                    </div>
+                    <a href="" target="_blank" class="youtube-link">Ouvir no YouTube</a>
+                    <!-- Janela pop-up com informações do artista (movida para cá) -->
+                    <div class="artist-popup">
+                        <h3 class="popup-artist-name"></h3>
+                        <p class="popup-artist-bio"></p>
+                        <p><strong>País:</strong> <span class="popup-artist-country"></span></p>
+                        <p><strong>Gêneros:</strong> <span class="popup-artist-genres"></span></p>
+                    </div>
+                </article>
+            </template>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Lucas Carreiro com a ajuda do Gemini Code Assist.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

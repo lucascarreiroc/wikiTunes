@@ -1,0 +1,820 @@
+{
+  "Sean Paul": {
+    "bio": "Cantor, rapper e produtor jamaicano conhecido por misturar reggae e dancehall com pop, alcançando sucesso internacional no início dos anos 2000.",
+    "anoNascimento": 1973,
+    "pais": "Jamaica",
+    "generos": [
+      "Dancehall",
+      "Reggae",
+      "Pop"
+    ]
+  },
+  "Keyshia Cole": {
+    "bio": "Cantora, compositora, produtora e atriz americana. Conhecida por suas baladas emocionais e por ser uma figura proeminente do R&B contemporâneo.",
+    "anoNascimento": 1981,
+    "pais": "EUA",
+    "generos": [
+      "R&B",
+      "Hip Hop Soul"
+    ]
+  },
+  "Queen": {
+    "bio": "Banda britânica de rock formada em Londres em 1970. É notável pela fusão de hard rock, ópera e pop, e por shows grandiosos.",
+    "anoNascimento": 1970,
+    "pais": "Reino Unido",
+    "generos": [
+      "Rock",
+      "Hard Rock",
+      "Glam Rock"
+    ]
+  },
+  "Nirvana": {
+    "bio": "Banda americana de rock formada em 1987. Liderou o movimento grunge no início dos anos 90, tornando-se uma das bandas mais influentes da história.",
+    "anoNascimento": 1987,
+    "pais": "EUA",
+    "generos": [
+      "Grunge",
+      "Alternative Rock"
+    ]
+  },
+  "Michael Jackson": {
+    "bio": "Cantor, compositor e dançarino americano, amplamente conhecido como o 'Rei do Pop'. Sua carreira revolucionou a música e videoclipes a partir dos anos 80.",
+    "anoNascimento": 1958,
+    "pais": "EUA",
+    "generos": [
+      "Pop",
+      "R&B",
+      "Soul",
+      "Dance"
+    ]
+  },
+  "Led Zeppelin": {
+    "bio": "Banda britânica de rock formada em Londres em 1968. Citada como uma das pioneiras do heavy metal e do hard rock, com forte influência do blues e do folk.",
+    "anoNascimento": 1968,
+    "pais": "Reino Unido",
+    "generos": [
+      "Hard Rock",
+      "Blues Rock",
+      "Folk Rock"
+    ]
+  },
+  "R.E.M.": {
+    "bio": "Banda americana de rock alternativo formada em Athens, Geórgia, em 1980. Conhecida por seu som melódico e por ser pioneira do rock alternativo moderno.",
+    "anoNascimento": 1980,
+    "pais": "EUA",
+    "generos": [
+      "Alternative Rock",
+      "Jangle Pop"
+    ]
+  },
+  "a-ha": {
+    "bio": "Banda norueguesa de synth-pop formada em Oslo em 1982. Ganhou fama mundialmente por seu som new wave e vídeos inovadores.",
+    "anoNascimento": 1982,
+    "pais": "Noruega",
+    "generos": [
+      "Synth-pop",
+      "New Wave"
+    ]
+  },
+  "Chico Buarque": {
+    "bio": "Cantor, compositor, dramaturgo e escritor brasileiro. É um dos maiores nomes da Música Popular Brasileira (MPB), conhecido por suas letras poéticas e críticas sociais.",
+    "anoNascimento": 1944,
+    "pais": "Brasil",
+    "generos": [
+      "MPB",
+      "Samba"
+    ]
+  },
+  "Dr. Dre": {
+    "bio": "Rapper, produtor musical e empresário americano. Figura crucial na popularização do West Coast hip hop e do G-funk.",
+    "anoNascimento": 1965,
+    "pais": "EUA",
+    "generos": [
+      "Hip Hop",
+      "G-funk"
+    ]
+  },
+  "Snoop Doggy Dogg": {
+    "bio": "Rapper e ator americano. Um dos artistas mais proeminentes do hip hop da Costa Oeste, inicialmente associado ao selo Death Row Records.",
+    "anoNascimento": 1971,
+    "pais": "EUA",
+    "generos": [
+      "Hip Hop",
+      "G-funk"
+    ]
+  },
+  "Daft Punk": {
+    "bio": "Duo francês de música eletrônica formado em 1993, conhecido por usar capacetes robóticos e por sua influência no house e no disco.",
+    "anoNascimento": 1993,
+    "pais": "França",
+    "generos": [
+      "Electronic",
+      "House",
+      "Disco"
+    ]
+  },
+  "Chet Baker": {
+    "bio": "Trompetista e vocalista de jazz americano. Figura central do movimento cool jazz e West Coast jazz, conhecido por seu lirismo melancólico.",
+    "anoNascimento": 1929,
+    "pais": "EUA",
+    "generos": [
+      "Cool Jazz",
+      "Jazz Vocal"
+    ]
+  },
+  "The White Stripes": {
+    "bio": "Duo americano de rock formado em Detroit em 1997. Conhecido por seu som garage rock minimalista e sua estética visual em vermelho, branco e preto.",
+    "anoNascimento": 1997,
+    "pais": "EUA",
+    "generos": [
+      "Garage Rock",
+      "Alternative Rock",
+      "Blues Rock"
+    ]
+  },
+  "Stevie Wonder": {
+    "bio": "Cantor, compositor e multi-instrumentista americano. Uma das figuras mais importantes da música popular do século XX, conhecido por seu trabalho no selo Motown.",
+    "anoNascimento": 1950,
+    "pais": "EUA",
+    "generos": [
+      "Soul",
+      "R&B",
+      "Pop",
+      "Funk"
+    ]
+  },
+  "Metallica": {
+    "bio": "Banda americana de heavy metal formada em Los Angeles em 1981. Considerada uma das pioneiras e maiores referências do gênero thrash metal.",
+    "anoNascimento": 1981,
+    "pais": "EUA",
+    "generos": [
+      "Heavy Metal",
+      "Thrash Metal"
+    ]
+  },
+  "Bob Marley & The Wailers": {
+    "bio": "Banda jamaicana de reggae liderada por Bob Marley. Responsável por popularizar globalmente o reggae, o ska e a cultura rastafari.",
+    "anoNascimento": 1963,
+    "pais": "Jamaica",
+    "generos": [
+      "Reggae",
+      "Ska",
+      "Rocksteady"
+    ]
+  },
+  "Green Day": {
+    "bio": "Banda americana de punk rock formada em 1987. Ganhou sucesso comercial no início dos anos 90, liderando o ressurgimento do punk rock na América.",
+    "anoNascimento": 1987,
+    "pais": "EUA",
+    "generos": [
+      "Punk Rock",
+      "Pop Punk",
+      "Alternative Rock"
+    ]
+  },
+  "Juanes": {
+    "bio": "Cantor, compositor e guitarrista colombiano de rock e pop latino. Conhecido por misturar ritmos tradicionais colombianos com rock moderno.",
+    "anoNascimento": 1972,
+    "pais": "Colômbia",
+    "generos": [
+      "Latin Pop",
+      "Rock en Español"
+    ]
+  },
+  "Simon & Garfunkel": {
+    "bio": "Duo vocal americano composto por Paul Simon e Art Garfunkel. Tornou-se um ícone da música folk-rock na década de 1960.",
+    "anoNascimento": 1964,
+    "pais": "EUA",
+    "generos": [
+      "Folk Rock",
+      "Pop"
+    ]
+  },
+  "David Bowie": {
+    "bio": "Músico, cantor, compositor e ator inglês, figura central na música popular por mais de cinco décadas.",
+    "anoNascimento": 1947,
+    "pais": "Reino Unido",
+    "generos": [
+      "Glam Rock",
+      "Art Rock",
+      "Pop",
+      "Experimental"
+    ]
+  },
+  "Oasis": {
+    "bio": "Banda de rock formada em Manchester em 1991, liderada pelos irmãos Gallagher.",
+    "anoNascimento": 1991,
+    "pais": "Reino Unido",
+    "generos": [
+      "Britpop",
+      "Alternative Rock"
+    ]
+  },
+  "Gloria Gaynor": {
+    "bio": "Cantora americana conhecida por sucessos da era disco, particularmente 'I Will Survive'.",
+    "anoNascimento": 1943,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Disco",
+      "Soul",
+      "R&B"
+    ]
+  },
+  "Psy": {
+    "bio": "Cantor, compositor e produtor sul-coreano que alcançou fama mundial com o single 'Gangnam Style'.",
+    "anoNascimento": 1977,
+    "pais": "Coreia do Sul",
+    "generos": [
+      "K-pop",
+      "Hip Hop",
+      "Dance"
+    ]
+  },
+  "SZA": {
+    "bio": "Cantora e compositora americana de R&B contemporâneo. Lançou seu álbum de estreia, 'Ctrl', em 2017.",
+    "anoNascimento": 1989,
+    "pais": "Estados Unidos",
+    "generos": [
+      "R&B",
+      "Neo Soul",
+      "Hip Hop"
+    ]
+  },
+  "Travis Scott": {
+    "bio": "Rapper, cantor, compositor e produtor americano. Lançou álbuns como 'Astroworld' e 'Utopia'.",
+    "anoNascimento": 1991,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Trap",
+      "Rage"
+    ]
+  },
+  "Pink Floyd": {
+    "bio": "Banda de rock inglesa formada em Londres em 1965, notável por suas composições progressivas e shows elaborados.",
+    "anoNascimento": 1965,
+    "pais": "Reino Unido",
+    "generos": [
+      "Progressive Rock",
+      "Psychedelic Rock",
+      "Art Rock"
+    ]
+  },
+  "Kelly Clarkson": {
+    "bio": "Cantora, compositora e apresentadora de televisão americana, vencedora da primeira temporada do American Idol.",
+    "anoNascimento": 1982,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Pop Rock",
+      "Pop",
+      "Soul"
+    ]
+  },
+  "Chitãozinho & Xororó": {
+    "bio": "Dupla sertaneja brasileira de São Paulo, formada pelos irmãos José e Durval de Lima.",
+    "anoNascimento": 1970,
+    "pais": "Brasil",
+    "generos": [
+      "Sertanejo",
+      "Música Caipira"
+    ]
+  },
+  "My Bloody Valentine": {
+    "bio": "Banda de rock alternativo formada em Dublin em 1983, pioneira do gênero shoegaze.",
+    "anoNascimento": 1983,
+    "pais": "Irlanda",
+    "generos": [
+      "Shoegaze",
+      "Noise Pop",
+      "Alternative Rock"
+    ]
+  },
+  "Mike Oldfield": {
+    "bio": "Compositor e multi-instrumentista inglês, conhecido por seu álbum de estreia, 'Tubular Bells', de 1973.",
+    "anoNascimento": 1953,
+    "pais": "Reino Unido",
+    "generos": [
+      "Progressive Rock",
+      "Ambient",
+      "New Age"
+    ]
+  },
+  "The Cure": {
+    "bio": "Banda de rock inglesa formada em 1976 em Crawley. Eles se tornaram proeminentes na cena pós-punk.",
+    "anoNascimento": 1976,
+    "pais": "Reino Unido",
+    "generos": [
+      "Post-Punk",
+      "Gothic Rock",
+      "New Wave"
+    ]
+  },
+  "Marvin Gaye": {
+    "bio": "Cantor, compositor e produtor americano associado à gravadora Motown. Um dos pilares da música soul.",
+    "anoNascimento": 1939,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Soul",
+      "R&B",
+      "Funk"
+    ]
+  },
+  "Pulp": {
+    "bio": "Banda de rock alternativo inglesa formada em Sheffield em 1978, liderada por Jarvis Cocker.",
+    "anoNascimento": 1978,
+    "pais": "Reino Unido",
+    "generos": [
+      "Britpop",
+      "Alternative Rock",
+      "Indie Pop"
+    ]
+  },
+  "Madonna": {
+    "bio": "Cantora, compositora e atriz americana que se tornou uma figura influente na cultura pop desde os anos 80.",
+    "anoNascimento": 1958,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Pop",
+      "Dance-Pop",
+      "Electropop"
+    ]
+  },
+  "Tom Jobim": {
+    "bio": "Compositor, maestro, pianista e arranjador brasileiro. Um dos criadores do movimento Bossa Nova.",
+    "anoNascimento": 1927,
+    "pais": "Brasil",
+    "generos": [
+      "Bossa Nova",
+      "Jazz",
+      "Música Popular Brasileira"
+    ]
+  },
+  "Elis Regina": {
+    "bio": "Cantora brasileira conhecida por sua técnica vocal e expressividade. Foi uma figura central na MPB.",
+    "anoNascimento": 1945,
+    "pais": "Brasil",
+    "generos": [
+      "Música Popular Brasileira",
+      "Bossa Nova",
+      "Jazz"
+    ]
+  },
+  "Soundgarden": {
+    "bio": "Banda americana de rock formada em Seattle em 1984, uma das pioneiras do movimento grunge.",
+    "anoNascimento": 1984,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Grunge",
+      "Alternative Metal",
+      "Hard Rock"
+    ]
+  },
+  "Wu-Tang Clan": {
+    "bio": "Coletivo de hip hop americano formado em Staten Island, Nova York, em 1992.",
+    "anoNascimento": 1992,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hardcore Hip Hop",
+      "East Coast Hip Hop"
+    ]
+  },
+  "Beyoncé": {
+    "bio": "Cantora, compositora e atriz americana. Alcançou a fama como membro do Destiny's Child antes de iniciar uma carreira solo.",
+    "anoNascimento": 1981,
+    "pais": "Estados Unidos",
+    "generos": [
+      "R&B",
+      "Pop",
+      "Soul"
+    ]
+  },
+  "The Dave Brubeck Quartet": {
+    "bio": "Quarteto de jazz americano fundado pelo pianista Dave Brubeck em 1951, conhecido por explorar compassos incomuns e ritmos inovadores.",
+    "anoNascimento": 1951,
+    "pais": "EUA",
+    "generos": [
+      "Jazz",
+      "Cool Jazz"
+    ]
+  },
+  "The Clash": {
+    "bio": "Banda de rock inglesa formada em 1976, que se tornou uma das principais expoentes da primeira onda do punk rock britânico.",
+    "anoNascimento": 1976,
+    "pais": "Reino Unido",
+    "generos": [
+      "Punk Rock",
+      "New Wave",
+      "Reggae"
+    ]
+  },
+  "Guns N' Roses": {
+    "bio": "Banda americana de hard rock formada em 1985, que alcançou sucesso global no final dos anos 80 e início dos anos 90.",
+    "anoNascimento": 1985,
+    "pais": "EUA",
+    "generos": [
+      "Hard Rock",
+      "Heavy Metal"
+    ]
+  },
+  "Leonard Cohen": {
+    "bio": "Cantor, compositor, poeta e romancista canadense, cujas obras frequentemente exploravam temas de religião, política e amor.",
+    "anoNascimento": 1934,
+    "pais": "Canadá",
+    "generos": [
+      "Folk Rock",
+      "Poesia",
+      "Música de Autor"
+    ]
+  },
+  "Luis Fonsi": {
+    "bio": "Cantor e compositor porto-riquenho que ganhou reconhecimento mundial após o lançamento de sua canção 'Despacito' em 2017.",
+    "anoNascimento": 1978,
+    "pais": "Porto Rico",
+    "generos": [
+      "Pop Latino",
+      "Reggaeton"
+    ]
+  },
+  "Daddy Yankee": {
+    "bio": "Rapper, cantor e produtor porto-riquenho, frequentemente citado como o 'Rei do Reggaeton' por popularizar o gênero globalmente.",
+    "anoNascimento": 1977,
+    "pais": "Porto Rico",
+    "generos": [
+      "Reggaeton",
+      "Hip Hop Latino"
+    ]
+  },
+  "The Killers": {
+    "bio": "Banda americana de rock alternativo formada em Las Vegas em 2001, conhecida por seu som influenciado pelo post-punk e new wave.",
+    "anoNascimento": 2001,
+    "pais": "EUA",
+    "generos": [
+      "Alternative Rock",
+      "New Wave"
+    ]
+  },
+  "Luciano Pavarotti": {
+    "bio": "Tenor lírico italiano que se tornou um dos cantores de ópera mais comercialmente bem-sucedidos de todos os tempos.",
+    "anoNascimento": 1935,
+    "pais": "Itália",
+    "generos": [
+      "Ópera",
+      "Música Clássica"
+    ]
+  },
+  "Parliament": {
+    "bio": "Banda americana de funk, liderada por George Clinton, conhecida por seu conceito de P-Funk e shows elaborados.",
+    "anoNascimento": 1970,
+    "pais": "EUA",
+    "generos": [
+      "Funk",
+      "P-Funk",
+      "Soul"
+    ]
+  },
+  "Massive Attack": {
+    "bio": "Coletivo musical inglês formado em Bristol em 1988, considerado um dos pioneiros e maiores expoentes do gênero trip hop.",
+    "anoNascimento": 1988,
+    "pais": "Reino Unido",
+    "generos": [
+      "Trip Hop",
+      "Eletrônica",
+      "Downtempo"
+    ]
+  },
+  "Legião Urbana": {
+    "bio": "Banda brasileira de rock formada em Brasília em 1982, reconhecida por suas letras poéticas e críticas sociais.",
+    "anoNascimento": 1982,
+    "pais": "Brasil",
+    "generos": [
+      "Rock Brasileiro",
+      "Post-Punk"
+    ]
+  },
+  "The Jesus and Mary Chain": {
+    "bio": "Banda escocesa de rock alternativo formada em 1983, notória por misturar ruído e feedback com melodias pop.",
+    "anoNascimento": 1983,
+    "pais": "Reino Unido",
+    "generos": [
+      "Noise Pop",
+      "Alternative Rock"
+    ]
+  },
+  "Bee Gees": {
+    "bio": "Grupo pop formado pelos irmãos Gibb, conhecido por harmonias vocais e por serem uma força dominante na era disco.",
+    "anoNascimento": 1958,
+    "pais": "Reino Unido",
+    "generos": [
+      "Pop",
+      "Disco",
+      "Soft Rock"
+    ]
+  },
+  "Billie Eilish": {
+    "bio": "Cantora e compositora americana que alcançou sucesso no final dos anos 2010 com um som distintivo que incorpora elementos eletrônicos e pop alternativo.",
+    "anoNascimento": 2001,
+    "pais": "EUA",
+    "generos": [
+      "Pop",
+      "Eletrônica",
+      "Dark Pop"
+    ]
+  },
+  "The Kid Laroi": {
+    "bio": "Rapper e cantor australiano que ganhou fama internacional por sua fusão de hip hop, pop e trap.",
+    "anoNascimento": 2003,
+    "pais": "Austrália",
+    "generos": [
+      "Hip Hop",
+      "Pop",
+      "Trap"
+    ]
+  },
+  "Justin Bieber": {
+    "bio": "Cantor canadense que se tornou uma estrela pop global na virada dos anos 2010, evoluindo seu som do teen pop para R&B e EDM.",
+    "anoNascimento": 1994,
+    "pais": "Canadá",
+    "generos": [
+      "Pop",
+      "R&B",
+      "Dance-Pop"
+    ]
+  },
+  "Rihanna": {
+    "bio": "Cantora, atriz e empresária barbadiana que alcançou fama global em meados dos anos 2000, conhecida por sua constante reinvenção musical.",
+    "anoNascimento": 1988,
+    "pais": "Barbados",
+    "generos": [
+      "R&B",
+      "Pop",
+      "Dancehall"
+    ]
+  },
+  "Jay-Z": {
+    "bio": "Rapper, produtor e empresário americano, considerado um dos artistas de hip hop mais influentes e bem-sucedidos de todos os tempos.",
+    "anoNascimento": 1969,
+    "pais": "EUA",
+    "generos": [
+      "Hip Hop",
+      "Rap"
+    ]
+  },
+  "Eminem": {
+    "bio": "Rapper, compositor e produtor americano, conhecido por suas rimas complexas e por ser um dos artistas mais vendidos do século XXI.",
+    "anoNascimento": 1972,
+    "pais": "EUA",
+    "generos": [
+      "Hip Hop",
+      "Rap"
+    ]
+  },
+  "Drake": {
+    "bio": "Rapper, cantor e ator canadense. Ganhou destaque no início dos anos 2000 na série de TV 'Degrassi'.",
+    "anoNascimento": 1986,
+    "pais": "Canadá",
+    "generos": [
+      "Hip Hop",
+      "R&B",
+      "Pop"
+    ]
+  },
+  "Taylor Swift": {
+    "bio": "Cantora e compositora americana conhecida por narrativas em suas canções e transições entre country, pop e indie folk.",
+    "anoNascimento": 1989,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Pop",
+      "Country",
+      "Folk",
+      "Indie"
+    ]
+  },
+  "Kendrick Lamar": {
+    "bio": "Rapper e compositor americano aclamado por suas letras complexas e conceituais. Vencedor do Prêmio Pulitzer de Música em 2018.",
+    "anoNascimento": 1987,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Conscious Rap",
+      "Jazz Rap"
+    ]
+  },
+  "Lady Gaga": {
+    "bio": "Cantora, compositora e atriz americana, conhecida por sua versatilidade musical e performances visuais extravagantes.",
+    "anoNascimento": 1986,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Pop",
+      "Dance-Pop",
+      "Electropop"
+    ]
+  },
+  "Cardi B": {
+    "bio": "Rapper e personalidade da mídia americana. Ganhou fama através das mídias sociais e do reality show 'Love & Hip Hop: New York'.",
+    "anoNascimento": 1992,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Trap"
+    ]
+  },
+  "Doja Cat": {
+    "bio": "Rapper, cantora e compositora americana. Começou a ganhar reconhecimento com o viral 'Mooo!' em 2018.",
+    "anoNascimento": 1995,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Pop",
+      "R&B",
+      "Hip Hop"
+    ]
+  },
+  "Lil Nas X": {
+    "bio": "Rapper e cantor americano que alcançou sucesso mundial em 2019 com a canção 'Old Town Road'.",
+    "anoNascimento": 1999,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Pop Rap",
+      "Country Trap"
+    ]
+  },
+  "Billy Ray Cyrus": {
+    "bio": "Cantor e ator americano, primariamente associado à música country. É pai da cantora Miley Cyrus.",
+    "anoNascimento": 1961,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Country",
+      "Pop Country"
+    ]
+  },
+  "Dua Lipa": {
+    "bio": "Cantora e compositora britânica de origem albanesa. Seu segundo álbum, 'Future Nostalgia', foi lançado em 2020.",
+    "anoNascimento": 1995,
+    "pais": "Reino Unido",
+    "generos": [
+      "Pop",
+      "Dance-Pop",
+      "Nu-Disco"
+    ]
+  },
+  "Post Malone": {
+    "bio": "Rapper, cantor e compositor americano conhecido por misturar gêneros como hip hop, pop, trap e rock.",
+    "anoNascimento": 1995,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Pop",
+      "Trap",
+      "R&B"
+    ]
+  },
+  "Swae Lee": {
+    "bio": "Rapper, cantor e compositor americano, mais conhecido como metade da dupla de hip hop Rae Sremmurd.",
+    "anoNascimento": 1993,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Trap",
+      "R&B"
+    ]
+  },
+  "Kanye West": {
+    "bio": "Rapper, produtor e designer americano. Figura influente no hip hop e na cultura popular do século XXI.",
+    "anoNascimento": 1977,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Gospel",
+      "Electropop"
+    ]
+  },
+  "Adele": {
+    "bio": "Cantora e compositora inglesa conhecida por sua voz potente e baladas emocionais. Uma das artistas mais vendidas do mundo.",
+    "anoNascimento": 1988,
+    "pais": "Reino Unido",
+    "generos": [
+      "Soul",
+      "Pop",
+      "R&B"
+    ]
+  },
+  "The Weeknd": {
+    "bio": "Cantor, compositor e produtor canadense. Conhecido por seu estilo R&B sombrio e, posteriormente, pop influenciado por new wave.",
+    "anoNascimento": 1990,
+    "pais": "Canadá",
+    "generos": [
+      "R&B",
+      "Pop",
+      "Synth-Pop"
+    ]
+  },
+  "Ariana Grande": {
+    "bio": "Cantora e atriz americana. Iniciou sua carreira na Broadway e em programas de televisão infantis antes de se tornar uma estrela pop global.",
+    "anoNascimento": 1993,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Pop",
+      "R&B"
+    ]
+  },
+  "Megan Thee Stallion": {
+    "bio": "Rapper americana que ganhou atenção inicial com seus freestyles no YouTube e mídias sociais.",
+    "anoNascimento": 1995,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Trap"
+    ]
+  },
+  "Olivia Rodrigo": {
+    "bio": "Cantora, compositora e atriz americana. Ganhou fama com papéis em séries da Disney e alcançou sucesso internacional com a canção 'Drivers License' em 2021.",
+    "anoNascimento": 2003,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Pop",
+      "Pop Rock",
+      "Bedroom Pop"
+    ]
+  },
+  "Frank Ocean": {
+    "bio": "Cantor, compositor e rapper americano. Membro fundador do coletivo Odd Future. Seu álbum 'Channel Orange' é altamente aclamado.",
+    "anoNascimento": 1987,
+    "pais": "Estados Unidos",
+    "generos": [
+      "R&B",
+      "Neo-Soul",
+      "Alternative R&B"
+    ]
+  },
+  "BTS": {
+    "bio": "Grupo musical sul-coreano (boy band) formado por sete membros. Eles alcançaram sucesso mundial e são conhecidos por suas letras socialmente conscientes.",
+    "anoNascimento": 2013,
+    "pais": "Coreia do Sul",
+    "generos": [
+      "K-Pop",
+      "Hip Hop",
+      "R&B"
+    ]
+  },
+  "Nicki Minaj": {
+    "bio": "Rapper, cantora, compositora e atriz trinitária-americana. Conhecida por sua versatilidade, flows rápidos e alter egos.",
+    "anoNascimento": 1982,
+    "pais": "Trinidad e Tobago",
+    "generos": [
+      "Hip Hop",
+      "Pop",
+      "R&B"
+    ]
+  },
+  "Katy Perry": {
+    "bio": "Cantora, compositora e atriz americana que alcançou o estrelato mundial com álbuns como 'One of the Boys' e 'Teenage Dream'.",
+    "anoNascimento": 1984,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Pop",
+      "Dance-pop",
+      "Electropop"
+    ]
+  },
+  "JENNIE": {
+    "bio": "Cantora, rapper e modelo sul-coreana. Ela é mais conhecida como membro do grupo feminino BLACKPINK.",
+    "anoNascimento": 1996,
+    "pais": "Coreia do Sul",
+    "generos": [
+      "K-pop",
+      "Hip hop",
+      "Dance"
+    ]
+  },
+  "Lily-Rose Depp": {
+    "bio": "Atriz e modelo franco-americana. Ela é conhecida por papéis em filmes como 'The King' e a série de TV 'The Idol'.",
+    "anoNascimento": 1999,
+    "pais": "França/Estados Unidos",
+    "generos": [
+      "Drama",
+      "Cinema",
+      "Suspense"
+    ]
+  },
+  "Marcelo Camelo": {
+    "bio": "Músico, cantor, compositor e produtor brasileiro. Foi o vocalista e guitarrista da banda Los Hermanos.",
+    "anoNascimento": 1978,
+    "pais": "Brasil",
+    "generos": [
+      "MPB",
+      "Rock Alternativo",
+      "Samba"
+    ]
+  },
+  "Black Eyed Peas": {
+    "bio": "Grupo de pop e hip-hop formado em Los Angeles. Eles ganharam projeção mundial após a entrada da Fergie em 2003, que marcou a fase mais popular da banda com grandes hits internacionais. Após sua saída, a função de voz feminina passou a ser assumida por J Rey Soul, que acompanha o grupo desde 2018.",
+    "anoNascimento": 1995,
+    "pais": "Estados Unidos",
+    "generos": [
+      "Hip Hop",
+      "Pop",
+      "R&B",
+      "Dance"
+    ]
+  }
+}
